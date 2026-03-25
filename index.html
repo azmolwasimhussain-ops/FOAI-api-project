@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public API Playground</title>
+    <meta name="description" content="Explore random data from public APIs in a modern playground.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+        <div class="blob blob-4"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1>Public API Playground</h1>
+            <p>Explore random data from public APIs</p>
+        </header>
+
+        <div class="grid">
+            <!-- Section 1: Dog Finder -->
+            <section class="card" id="dog-section">
+                <div class="card-header">
+                    <h2><i class="fas fa-dog"></i> Dog Finder</h2>
+                    <p>Random dog images & breeds</p>
+                </div>
+                <div class="card-content" id="dog-content">
+                    <div class="placeholder"><i class="fas fa-image"></i></div>
+                </div>
+                <div class="card-actions">
+                    <button id="btn-dog" class="primary-btn">Get Dog</button>
+                </div>
+            </section>
+
+            <!-- Section 2: Joke Generator -->
+            <section class="card" id="joke-section">
+                <div class="card-header">
+                    <h2><i class="fas fa-laugh-squint"></i> Joke Generator</h2>
+                    <p>Official Joke API</p>
+                </div>
+                <div class="card-content" id="joke-content">
+                    <div class="joke-container placeholder-text">
+                        <p class="setup">Ready for a joke?</p>
+                        <p class="punchline">Click the button below!</p>
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <button id="btn-joke" class="primary-btn">Get Joke</button>
+                    <button id="btn-joke-next" class="secondary-btn hidden" disabled>Next Joke <i
+                            class="fas fa-arrow-right"></i></button>
+                </div>
+            </section>
+
+            <!-- Section 3: Random User Profile -->
+            <section class="card" id="user-section">
+                <div class="card-header">
+                    <h2><i class="fas fa-user-circle"></i> Random User</h2>
+                    <p>Random User Generator</p>
+                </div>
+                <div class="card-content" id="user-content">
+                    <div class="placeholder"><i class="fas fa-id-card"></i></div>
+                </div>
+                <div class="card-actions">
+                    <button id="btn-user" class="primary-btn">Get User</button>
+                </div>
+            </section>
+
+            <!-- Section 4: Posts Section -->
+            <section class="card" id="posts-section">
+                <div class="card-header">
+                    <h2><i class="fas fa-list-alt"></i> Posts</h2>
+                    <p>JSONPlaceholder (Max 5)</p>
+                </div>
+                <div class="card-content" id="posts-content">
+                    <div class="placeholder"><i class="fas fa-stream"></i></div>
+                </div>
+                <div class="card-actions">
+                    <button id="btn-posts" class="primary-btn">Get Posts</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
